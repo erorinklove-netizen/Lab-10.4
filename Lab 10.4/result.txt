@@ -1,0 +1,4 @@
+Total lines: 1
+Max line length: 5
+Empty lines count: 0
+First line starting with 'a' and ending with 'e': No matching line found
